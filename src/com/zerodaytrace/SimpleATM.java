@@ -52,7 +52,7 @@ public class SimpleATM {
 
             switch (choice) {
                 case "1":
-                    System.out.printf("Current balance: %.2f%n", account.getBalance());
+                    System.out.printf("Current balance: $%.2f%n", account.getBalance());
                     break;
 
                 case "2": {
